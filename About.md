@@ -1,0 +1,2 @@
+# Welcome to the MoveDaCircle wiki!
+This extremely useful desktop application lets you while away hours on end moving an unsuspecting **circle **around a vicious **rectangle **in a danger-fraught **window**! Enjoy the exhilaration and adrenaline right now!
